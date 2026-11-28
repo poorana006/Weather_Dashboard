@@ -55,7 +55,7 @@ A modern, responsive weather dashboard that helps users explore real-time weathe
 
 ## 👩‍💻 Developer
 
-**Sindhu R**
+ POORANACHANDRAN P
 
 Computer and Communication Engineering Student
 
